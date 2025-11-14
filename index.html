@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ปฏิทินการดำเนินงาน ISO 14001:2015</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #f4f7f6;
+        }
+        /* Style for the timeline line */
+        .timeline-line {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 2rem;
+            bottom: 2rem;
+            width: 4px;
+            background-color: #d1d5db; /* gray-300 */
+            border-radius: 2px;
+        }
+        
+        /* Adjust layout for mobile */
+        @media (max-width: 767px) {
+            .timeline-line {
+                left: 2rem;
+                transform: translateX(-50%);
+            }
+            .timeline-item {
+                width: 100%;
+                padding-left: 4rem; /* Space for the line and icon */
+                padding-right: 1rem;
+                margin-bottom: 2rem;
+            }
+            .timeline-item > div:first-child {
+                /* Reset alignment for mobile */
+                text-align: left;
+            }
+            .timeline-item-left {
+                left: 0;
+            }
+            .timeline-item-right {
+                left: 0;
+            }
+            .timeline-icon {
+                left: 2rem; /* Align icon with the line */
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 md:p-12">
+
+    <div class="container mx-auto max-w-6xl">
+        <h1 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">
+            ปฏิทินการดำเนินงานระบบการจัดการสิ่งแวดล้อม<br>ISO 14001:2015 ประจำปี พ.ศ. 2568
+        </h1>
+
+        <div class="relative">
+            <!-- The vertical timeline line -->
+            <div class="timeline-line hidden md:block"></div>
+
+            <!-- Timeline Item 1: ประชุมเตรียมความพร้อม (14/11/68) -->
+            <div class="timeline-item md:w-1/2 md:pr-8 md:timeline-item-left relative mb-12">
+                <div class="timeline-icon absolute top-2 left-1/2 md:left-auto md:right-0 transform -translate-x-1/2 md:translate-x-1/2 -translate-y-1 bg-blue-500 rounded-full w-10 h-10 flex items-center justify-center text-white shadow-lg">
+                    <!-- Users Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-blue-500">
+                    <span class="font-bold text-lg text-blue-600">14 พฤศจิกายน 2568</span>
+                    <h3 class="text-xl font-semibold text-gray-900 mt-1 mb-3">การประชุมเรื่องการเตรียมความพร้อม</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>เวลา:</strong> 15:00 น.</li>
+                        <li><strong>สถานที่:</strong> ห้อง ป. 1 อาคารศาลายา</li>
+                        <li><strong>ผู้เข้าร่วม:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>1. ผู้อำนวยการกองกายภาพฯ</li>
+                                <li>2. คณะทำงาน</li>
+                                <li>3. เจ้าหน้าที่ Admin ประจำหน่วยงาน (DCO)</li>
+                            </ul>
+                        </li>
+                        <li><strong>รายละเอียด:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>- การเตรียมเอกสาร (EP, EF, SD)</li>
+                                <li>- การเตรียมความพร้อมเพื่อรับการตรวจประเมิน</li>
+                                <li>- แนวทางการบริหารจัดการเอกสาร ISO</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Timeline Item 2: จัดทำเอกสารดิจิทัล (14-21/11/68) -->
+            <div class="timeline-item md:w-1/2 md:pl-8 md:timeline-item-right relative mb-12 md:ml-auto">
+                <div class="timeline-icon absolute top-2 left-1/2 md:left-0 transform -translate-x-1/2 -translate-y-1 bg-green-500 rounded-full w-10 h-10 flex items-center justify-center text-white shadow-lg">
+                    <!-- File Text Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-green-500">
+                    <span class="font-bold text-lg text-green-600">14 - 21 พฤศจิกายน 2568</span>
+                    <h3 class="text-xl font-semibold text-gray-900 mt-1 mb-3">ดำเนินการจัดทำเอกสารดิจิทัล</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>ผู้เข้าร่วม:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>1. คณะทำงาน</li>
+                                <li>2. เจ้าหน้าที่ Admin ประจำหน่วยงาน (DCO)</li>
+                            </ul>
+                        </li>
+                        <li><strong>รายละเอียด:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>- Upload ไฟล์ใน Google Drive</li>
+                                <li>- ตรวจสอบเอกสารใน Google Drive</li>
+                                <li>- ส่งเอกสารอนุมัติผ่าน e-Document</li>
+                                <li>- จัดเตรียมไฟล์เอกสารให้สมบูรณ์</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Timeline Item 3: ประชุมเตรียมพร้อมผู้ตรวจ (17/11/68) -->
+            <div class="timeline-item md:w-1/2 md:pr-8 md:timeline-item-left relative mb-12">
+                <div class="timeline-icon absolute top-2 left-1/2 md:left-auto md:right-0 transform -translate-x-1/2 md:translate-x-1/2 -translate-y-1 bg-blue-500 rounded-full w-10 h-10 flex items-center justify-center text-white shadow-lg">
+                    <!-- Users Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-blue-500">
+                    <span class="font-bold text-lg text-blue-600">17 พฤศจิกายน 2568</span>
+                    <h3 class="text-xl font-semibold text-gray-900 mt-1 mb-3">ประชุมเตรียมพร้อมเป็นผู้ตรวจประเมิน</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>เวลา:</strong> 14:30 - 15:30 น.</li>
+                        <li><strong>สถานที่:</strong> ห้อง ป. 1 อาคารศาลายา</li>
+                        <li><strong>ผู้เข้าร่วม:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>1. ผู้อำนวยการกองกายภาพฯ</li>
+                                <li>2. คณะตรวจประเมิน</li>
+                            </ul>
+                        </li>
+                        <li><strong>รายละเอียด:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>- วิธีการจัดทำ Check list</li>
+                                <li>- กระบวนการตรวจประเมิน (ออนไลน์)</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Timeline Item 4: สรุปข้อมูล (21/11/68 - 2/12/68) -->
+            <div class="timeline-item md:w-1/2 md:pl-8 md:timeline-item-right relative mb-12 md:ml-auto">
+                <div class="timeline-icon absolute top-2 left-1/2 md:left-0 transform -translate-x-1/2 -translate-y-1 bg-purple-500 rounded-full w-10 h-10 flex items-center justify-center text-white shadow-lg">
+                    <!-- Chart Pie Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" />
+                    </svg>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-purple-500">
+                    <span class="font-bold text-lg text-purple-600">21 พฤศจิกายน - 2 ธันวาคม 2568</span>
+                    <h3 class="text-xl font-semibold text-gray-900 mt-1 mb-3">สรุปข้อมูล (EP, EF, SD)</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>ผู้เข้าร่วม:</strong> คณะทำงาน</li>
+                        <li><strong>รายละเอียด:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>- สรุปผลการดำเนินงาน ประจำปีงบประมาณ 2568</li>
+                                <li>- จัดทำใน Canva Template</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Timeline Item 5: ตรวจ Internal Audit สถานที่ (25/11/68) -->
+            <div class="timeline-item md:w-1/2 md:pr-8 md:timeline-item-left relative mb-12">
+                <div class="timeline-icon absolute top-2 left-1/2 md:left-auto md:right-0 transform -translate-x-1/2 md:translate-x-1/2 -translate-y-1 bg-red-500 rounded-full w-10 h-10 flex items-center justify-center text-white shadow-lg">
+                    <!-- Clipboard Check Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+                    </svg>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-red-500">
+                    <span class="font-bold text-lg text-red-600">25 พฤศจิกายน 2568</span>
+                    <h3 class="text-xl font-semibold text-gray-900 mt-1 mb-3">ตรวจ Internal Audit (สถานที่)</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>เวลา:</strong> 9:00 - 11:30 น.</li>
+                        <li><strong>สถานที่:</strong> อาคารศาลายา, อเนก, อนุรักษ์ฯ, ระบบบำบัดน้ำเสีย, สถานีไฟฟ้าย่อย, พื้นที่ก่อสร้าง</li>
+                        <li><strong>ผู้เข้าร่วม:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>1. คณะตรวจประเมิน</li>
+                                <li>2. คณะทำงาน (ประจำสถานที่)</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Timeline Item 6: ตรวจ Internal Audit เอกสาร (25/11/68) -->
+            <div class="timeline-item md:w-1/2 md:pl-8 md:timeline-item-right relative mb-12 md:ml-auto">
+                <div class="timeline-icon absolute top-2 left-1/2 md:left-0 transform -translate-x-1/2 -translate-y-1 bg-red-500 rounded-full w-10 h-10 flex items-center justify-center text-white shadow-lg">
+                    <!-- Clipboard Check Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+                    </svg>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-red-500">
+                    <span class="font-bold text-lg text-red-600">25 พฤศจิกายน 2568</span>
+                    <h3 class="text-xl font-semibold text-gray-900 mt-1 mb-3">ตรวจ Internal Audit (เอกสาร)</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>เวลา:</strong> 13:00 - 15:00 น.</li>
+                        <li><strong>สถานที่:</strong> ห้อง ป. 1, ป.2, ป.3, ป.4 อาคารศาลายา</li>
+                        <li><strong>ผู้เข้าร่วม:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>1. ผู้อำนวยการกองกายภาพฯ</li>
+                                <li>2. คณะทำงาน</li>
+                                <li>3. คณะตรวจประเมิน</li>
+                            </ul>
+                        </li>
+                        <li><strong>รายละเอียด:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>- ตรวจประเมิน "ผ่านระบบออนไลน์"</li>
+                                <li>- ออกรายงาน CAR (ถ้าพบ) ผ่านระบบออนไลน์</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Timeline Item 7: ส่งแก้ไข CAR (25/11/68 - 2/12/68) -->
+            <div class="timeline-item md:w-1/2 md:pr-8 md:timeline-item-left relative mb-12">
+                <div class="timeline-icon absolute top-2 left-1/2 md:left-auto md:right-0 transform -translate-x-1/2 md:translate-x-1/2 -translate-y-1 bg-yellow-500 rounded-full w-10 h-10 flex items-center justify-center text-white shadow-lg">
+                    <!-- Pencil Alt Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                    </svg>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-yellow-500">
+                    <span class="font-bold text-lg text-yellow-600">25 พฤศจิกายน - 2 ธันวาคม 2568</span>
+                    <h3 class="text-xl font-semibold text-gray-900 mt-1 mb-3">ส่งแก้ไขข้อบกพร่อง (CAR)</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>รายละเอียด:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>- ส่งแก้ไขผ่านระบบ e-Document</li>
+                                <li>- (ภายใน 7 วันทำการ)</li>
+                            </ul>
+                        </li>
+                        <li><strong>ผู้เกี่ยวข้อง:</strong>
+                            <ul class="list-none pl-6 mt-1 text-sm">
+                                <li>- ผอ. กองกายภาพฯ (อนุมัติ)</li>
+                                <li>- หัวหน้างาน/คณะทำงาน (แก้ไข)</li>
+                                <li>- คณะตรวจประเมิน (ตรวจสอบ)</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div> <!-- End relative timeline container -->
+    </div> <!-- End container -->
+
+</body>
+</html>
